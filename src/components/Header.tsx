@@ -242,11 +242,13 @@ export function Header() {
                   src="/images/logo.png"
                   alt="Profuture Technologies Logo"
                   className="block dark:hidden h-10 sm:h-12 w-auto object-contain"
+                  style={{ height: "100px", width: "150px" }}
                 />
                 <img
                   src="/images/logo-dark.png"
                   alt="Profuture Technologies Logo"
                   className="hidden dark:block h-10 sm:h-12 w-auto object-contain"
+                  style={{ height: "100px", width: "150px" }}
                 />
               </span>
             </Link>
