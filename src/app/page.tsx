@@ -349,7 +349,7 @@ export default function HomePage() {
       </div>
 
       {/* =================================================================
-           6. WHY CHOOSE US + INTERACTIVE COST ESTIMATORS
+           6. WHY CHOOSE US
          ================================================================= */}
       <section className="py-16 lg:py-20 bg-white dark:bg-[#070d1b]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -363,7 +363,7 @@ export default function HomePage() {
           </div>
 
           {/* Destiny 4-Column Line-Art Advantages Row */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             <div className="text-center space-y-3 px-2">
               <img src="/images/destiny/why-innovation.svg" alt="" className="w-16 h-16 mx-auto" />
               <h3 className="font-sans text-[18.47px] font-medium text-[#706d6e] dark:text-white">
@@ -397,57 +397,9 @@ export default function HomePage() {
                 Transparent Scoping
               </h3>
               <p className="text-[15.5px] text-[#8e94a7] dark:text-slate-400 leading-relaxed">
-                Interactive investment calculators and milestone-driven sprint visibility.
+                Clear milestone-driven sprint visibility and predictable delivery timelines.
               </p>
             </div>
-          </div>
-
-          {/* Preserved 3 Interactive Calculators in Destiny Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <Link href="/tools/software-cost-calculator" className="destiny-card p-7 group">
-              <div className="space-y-3">
-                <div className="flex items-center justify-between">
-                  <span className="destiny-pill">01 &bull; INTERACTIVE ESTIMATOR</span>
-                  <span className="text-[#8e94a7] group-hover:text-[#0940bd] transition-colors">&#8599;</span>
-                </div>
-                <h3 className="text-lg font-bold text-[#023098] dark:text-white group-hover:text-[#0940bd]">
-                  Software Cost Calculator
-                </h3>
-                <p className="text-sm text-[#706d6e] dark:text-slate-400">
-                  Estimate budget &amp; timeline for your custom web or mobile app.
-                </p>
-              </div>
-            </Link>
-
-            <Link href="/tools/erp-cost-calculator" className="destiny-card p-7 group">
-              <div className="space-y-3">
-                <div className="flex items-center justify-between">
-                  <span className="destiny-pill-blue">02 &bull; ENTERPRISE ROI</span>
-                  <span className="text-[#8e94a7] group-hover:text-[#0940bd] transition-colors">&#8599;</span>
-                </div>
-                <h3 className="text-lg font-bold text-[#023098] dark:text-white group-hover:text-[#0940bd]">
-                  ERP Cost &amp; ROI Estimator
-                </h3>
-                <p className="text-sm text-[#706d6e] dark:text-slate-400">
-                  Calculate custom ERP implementation scope by team size &amp; modules.
-                </p>
-              </div>
-            </Link>
-
-            <Link href="/tools/ai-cost-calculator" className="destiny-card p-7 group">
-              <div className="space-y-3">
-                <div className="flex items-center justify-between">
-                  <span className="destiny-pill">03 &bull; GENERATIVE AI</span>
-                  <span className="text-[#8e94a7] group-hover:text-[#a44cee] transition-colors">&#8599;</span>
-                </div>
-                <h3 className="text-lg font-bold text-[#023098] dark:text-white group-hover:text-[#0940bd]">
-                  AI &amp; Agent Cost Estimator
-                </h3>
-                <p className="text-sm text-[#706d6e] dark:text-slate-400">
-                  Scope RAG pipelines, LLM fine-tuning, and autonomous AI agents.
-                </p>
-              </div>
-            </Link>
           </div>
         </div>
       </section>

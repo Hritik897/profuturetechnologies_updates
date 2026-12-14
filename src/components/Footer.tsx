@@ -177,8 +177,6 @@ export function Footer() {
           <div className="flex flex-wrap items-center gap-4 text-xs">
             <Link href="/trust-signals" className="hover:text-[#023098]">Privacy &amp; Security</Link>
             <span className="text-[#d3d3d3]">|</span>
-            <Link href="/tools/software-cost-calculator" className="hover:text-[#023098]">Cost Estimator</Link>
-            <span className="text-[#d3d3d3]">|</span>
             <a href="https://twitter.com/ProfutureTech" target="_blank" rel="noopener noreferrer" className="hover:text-[#023098]">Twitter</a>
             <span className="text-[#d3d3d3]">|</span>
             <a href="#" className="hover:text-[#023098]">Back to top &uarr;</a>

@@ -38,16 +38,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  const calculatorRoutes: MetadataRoute.Sitemap = [
-    'software-cost-calculator',
-    'erp-cost-calculator',
-    'ai-cost-calculator',
-  ].map((calcId) => ({
-    url: `${baseUrl}/tools/${calcId}`,
-    changeFrequency: 'weekly',
-    priority: 0.7,
-  }));
-
   const industryRoutes: MetadataRoute.Sitemap = Object.keys(industries).map((indKey) => ({
     url: `${baseUrl}/software-development-${indKey}`,
     changeFrequency: 'weekly',
@@ -70,7 +60,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...serviceRoutes,
     ...projectRoutes,
     ...blogRoutes,
-    ...calculatorRoutes,
     ...industryRoutes,
     ...programmaticRoutes,
   ];
