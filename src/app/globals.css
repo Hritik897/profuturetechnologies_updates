@@ -1,0 +1,499 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Nunito', 'Inter', system-ui, sans-serif;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #212529;
+  }
+
+  .dark body {
+    background-color: #070d1b;
+    color: #e6eefb;
+  }
+}
+
+@layer components {
+  /* =========================================================
+     DESTINY IT SERVICES — VISUAL DESIGN SYSTEM
+     ========================================================= */
+
+  /* Multi-stop Royal Navy -> Royal Blue -> Purple -> Coral gradient text */
+  .text-destiny-gradient {
+    background: linear-gradient(90deg, #0c2968 0%, #023098 25%, #0940bd 50%, #a44cee 75%, #ff847f 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .dark .text-destiny-gradient {
+    background: linear-gradient(90deg, #7aa7ff 0%, #a5c0ff 30%, #c084fc 70%, #ff9b97 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .text-destiny-accent {
+    background: linear-gradient(90deg, #0940bd 0%, #a44cee 50%, #ff847f 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* Section eyebrow pills */
+  .destiny-pill,
+  .tech-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.35rem 0.95rem;
+    border-radius: 6px;
+    background-color: #f7f4ff;
+    color: #5842bc;
+    font-family: 'Poppins', 'Nunito', sans-serif;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    line-height: 1.4;
+  }
+
+  .dark .destiny-pill,
+  .dark .tech-eyebrow {
+    background-color: rgba(88, 66, 188, 0.22);
+    color: #c4b5fd;
+  }
+
+  .destiny-pill-blue {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.35rem 0.95rem;
+    border-radius: 6px;
+    background-color: #e6ecf8;
+    color: #0940bd;
+    font-family: 'Poppins', 'Nunito', sans-serif;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    line-height: 1.4;
+  }
+
+  .dark .destiny-pill-blue {
+    background-color: rgba(9, 64, 189, 0.25);
+    color: #93c5fd;
+  }
+
+  /* Signature 25px Destiny Card */
+  .destiny-card,
+  .surface-card,
+  .bpx-blueprint-card {
+    background-color: #ffffff;
+    border: 1px solid #eaecf0;
+    border-radius: 25px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  }
+
+  .destiny-card:hover,
+  .surface-card:hover,
+  .bpx-blueprint-card:hover {
+    box-shadow: -2px 4px 12px rgba(234, 236, 240, 0.92);
+    border-color: #d8dce6;
+    transform: translateY(-2px);
+  }
+
+  .dark .destiny-card,
+  .dark .surface-card,
+  .dark .bpx-blueprint-card {
+    background-color: #0d1629;
+    border-color: rgba(255, 255, 255, 0.1);
+  }
+
+  .dark .destiny-card:hover,
+  .dark .surface-card:hover,
+  .dark .bpx-blueprint-card:hover {
+    box-shadow: -2px 6px 20px rgba(2, 48, 152, 0.28);
+    border-color: rgba(164, 76, 238, 0.45);
+  }
+
+  /* Testimonial / Review card */
+  .destiny-review-card {
+    background-color: #ffffff;
+    border: 1px solid rgba(99, 99, 99, 0.22);
+    border-radius: 1.5rem;
+    transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+  }
+
+  .destiny-review-card:hover {
+    box-shadow: -0.3rem 0.3rem 0.8rem rgba(99, 99, 99, 0.26);
+    transform: translateY(-3px);
+  }
+
+  .dark .destiny-review-card {
+    background-color: #0d1629;
+    border-color: rgba(255, 255, 255, 0.14);
+  }
+
+  /* Primary solid CTA pill (#023098 -> #0940bd hover) */
+  .destiny-btn-primary,
+  .btn-logo-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: #023098;
+    color: #ffffff;
+    font-family: 'Poppins', 'Nunito', sans-serif;
+    font-weight: 600;
+    border-radius: 9999px;
+    transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 6px 18px rgba(2, 48, 152, 0.2);
+  }
+
+  .destiny-btn-primary:hover,
+  .btn-logo-primary:hover {
+    background-color: #0940bd;
+    transform: translateY(-1px);
+    box-shadow: 0 10px 24px rgba(9, 64, 189, 0.28);
+  }
+
+  /* Secondary outline CTA pill */
+  .destiny-btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: #ffffff;
+    color: #0940bd;
+    border: 1.5px solid #0940bd;
+    font-family: 'Poppins', 'Nunito', sans-serif;
+    font-weight: 600;
+    border-radius: 9999px;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  }
+
+  .destiny-btn-outline:hover {
+    background-color: #0940bd;
+    color: #ffffff;
+    transform: translateY(-1px);
+  }
+
+  .dark .destiny-btn-outline {
+    background-color: rgba(9, 64, 189, 0.12);
+    color: #93c5fd;
+    border-color: #60a5fa;
+  }
+
+  /* Navbar styles */
+  .destiny-header {
+    background-color: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #eaecf0;
+  }
+
+  .dark .destiny-header {
+    background-color: rgba(7, 13, 27, 0.92);
+    border-bottom-color: rgba(255, 255, 255, 0.1);
+  }
+
+  /* Two-column Mega Dropdown */
+  .destiny-dropdown {
+    background-color: #ffffff;
+    border-radius: 1.5rem;
+    border: 2px solid rgba(59, 59, 59, 0.156);
+    box-shadow: -0.5rem 0.5rem 0.8rem rgba(133, 133, 133, 0.28);
+  }
+
+  .dark .destiny-dropdown {
+    background-color: #0d1629;
+    border-color: rgba(255, 255, 255, 0.14);
+    box-shadow: -0.5rem 0.5rem 1.2rem rgba(0, 0, 0, 0.5);
+  }
+
+  /* Lavender wave band */
+  .destiny-lavender-band {
+    background-color: #f0eff5;
+  }
+
+  .dark .destiny-lavender-band {
+    background-color: #0a1224;
+  }
+
+  /* Soft ambient hero orb */
+  .destiny-hero-orb {
+    position: absolute;
+    border-radius: 9999px;
+    filter: blur(60px);
+    pointer-events: none;
+    opacity: 0.45;
+  }
+
+  /* Chip tag inside cards */
+  .destiny-chip,
+  .bpx-chip-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.3rem 0.75rem;
+    border-radius: 9999px;
+    background-color: #f4f2fb;
+    color: #5842bc;
+    font-size: 0.75rem;
+    font-weight: 600;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .destiny-chip:hover,
+  .bpx-chip-tag:hover {
+    background-color: #e6ecf8;
+    color: #0940bd;
+  }
+
+  .dark .destiny-chip,
+  .dark .bpx-chip-tag {
+    background-color: rgba(88, 66, 188, 0.2);
+    color: #c4b5fd;
+  }
+
+  /* Form input (11px radius, #d3d3d3 border) */
+  .destiny-input,
+  .input-themed {
+    width: 100%;
+    border-radius: 11px;
+    border: 1px solid #d3d3d3;
+    background-color: #ffffff;
+    color: #212529;
+    padding: 0.75rem 1rem;
+    font-size: 0.9375rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    outline: none;
+  }
+
+  .destiny-input::placeholder,
+  .input-themed::placeholder {
+    color: #8e94a7;
+  }
+
+  .destiny-input:focus,
+  .input-themed:focus {
+    border-color: #0940bd;
+    box-shadow: 0 0 0 3px rgba(9, 64, 189, 0.14);
+  }
+
+  .dark .destiny-input,
+  .dark .input-themed {
+    background-color: #0f1a30;
+    border-color: rgba(255, 255, 255, 0.16);
+    color: #e6eefb;
+  }
+
+  .dark .destiny-input:focus,
+  .dark .input-themed:focus {
+    border-color: #60a5fa;
+    box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.18);
+  }
+
+  /* Service interactive row (preserved compatibility) */
+  .bpx-service-row {
+    background-color: #ffffff;
+    border: 1px solid #eaecf0;
+    border-radius: 25px;
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  }
+
+  .bpx-service-row:hover {
+    box-shadow: -2px 4px 12px rgba(234, 236, 240, 0.92);
+    border-color: #c7d5f5;
+    transform: translateY(-2px);
+  }
+
+  .dark .bpx-service-row {
+    background-color: #0d1629;
+    border-color: rgba(255, 255, 255, 0.1);
+  }
+
+  /* Backward-compatible & Destiny IT Services mapped utilities */
+  .text-gradient-logo {
+    background: linear-gradient(90deg, #0c2968 0%, #023098 25%, #0940bd 50%, #a44cee 75%, #ff847f 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .dark .text-gradient-logo {
+    background: linear-gradient(90deg, #7aa7ff 0%, #a5c0ff 30%, #c084fc 70%, #ff9b97 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .btn-logo-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: #ffffff;
+    color: #0940bd;
+    border: 1.5px solid #0940bd;
+    font-family: 'Poppins', 'Nunito', sans-serif;
+    font-weight: 600;
+    border-radius: 9999px;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  }
+
+  .btn-logo-secondary:hover {
+    background-color: #0940bd;
+    color: #ffffff;
+    transform: translateY(-1px);
+  }
+
+  .btn-logo-gold {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background: linear-gradient(90deg, #023098 0%, #6b48dc 60%, #a44cee 100%);
+    color: #ffffff;
+    font-family: 'Poppins', 'Nunito', sans-serif;
+    font-weight: 600;
+    border-radius: 9999px;
+    transition: opacity 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 8px 22px rgba(2, 48, 152, 0.25);
+  }
+
+  .btn-logo-gold:hover {
+    opacity: 0.94;
+    transform: translateY(-1px);
+  }
+
+  .bg-tech-grid {
+    background: radial-gradient(circle at 12% 15%, rgba(164, 76, 238, 0.08), transparent 42%),
+      radial-gradient(circle at 88% 20%, rgba(255, 132, 127, 0.09), transparent 40%),
+      radial-gradient(circle at 50% 80%, rgba(9, 64, 189, 0.05), transparent 45%),
+      #ffffff;
+  }
+
+  .dark .bg-tech-grid {
+    background: radial-gradient(circle at 12% 15%, rgba(164, 76, 238, 0.14), transparent 42%),
+      radial-gradient(circle at 88% 20%, rgba(255, 132, 127, 0.1), transparent 40%),
+      #070d1b;
+  }
+
+  .bpx-mx-grid {
+    display: grid;
+    gap: 1.5rem;
+  }
+
+  .bpx-mx-cell {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    border: 1px solid #eaecf0;
+    border-radius: 25px;
+    padding: 1.75rem;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  }
+
+  .bpx-mx-cell:hover {
+    box-shadow: -2px 4px 12px rgba(234, 236, 240, 0.92);
+    border-color: #d8dce6;
+    transform: translateY(-2px);
+  }
+
+  .dark .bpx-mx-cell {
+    background-color: #0d1629;
+    border-color: rgba(255, 255, 255, 0.1);
+  }
+
+  .bpx-filter-tab {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.55rem 1.25rem;
+    border-radius: 9999px;
+    border: 1px solid #eaecf0;
+    background-color: #ffffff;
+    color: #706d6e;
+    font-family: 'Poppins', 'Nunito', sans-serif;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+  }
+
+  .bpx-filter-tab:hover {
+    border-color: #0940bd;
+    color: #0940bd;
+  }
+
+  .bpx-filter-tab.is-active {
+    background-color: #023098;
+    border-color: #023098;
+    color: #ffffff;
+    box-shadow: 0 6px 16px rgba(2, 48, 152, 0.22);
+  }
+
+  .dark .bpx-filter-tab {
+    background-color: #0d1629;
+    border-color: rgba(255, 255, 255, 0.12);
+    color: #cbd5e1;
+  }
+
+  .dark .bpx-filter-tab.is-active {
+    background-color: #0940bd;
+    border-color: #0940bd;
+    color: #ffffff;
+  }
+
+  /* Scroll reveal transitions */
+  .reveal-on-scroll {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  }
+
+  /* Subtle concentric stat rings & crosshair (Destiny TotalProject motif) */
+  .destiny-stat-ring {
+    border: 2.5px dashed rgba(205, 208, 224, 0.7);
+    border-radius: 9999px;
+  }
+
+  .destiny-stat-ring-inner {
+    border: 2.5px dashed rgba(205, 208, 224, 0.65);
+    border-radius: 9999px;
+  }
+
+  .destiny-crosshair-v {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, #0940bd 50%, rgba(255, 255, 255, 0) 100%);
+  }
+
+  .destiny-crosshair-h {
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, #0940bd 50%, rgba(255, 255, 255, 0) 100%);
+  }
+
+  /* Tech Stack Marquee (Destiny carousel-wrapper) */
+  @keyframes destiny-marquee {
+    0% {
+      transform: translateX(0%);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+  .animate-destiny-marquee {
+    display: flex;
+    width: max-content;
+    animation: destiny-marquee 18s linear infinite;
+  }
+
+  .animate-destiny-marquee:hover {
+    animation-play-state: paused;
+  }
+
+  .animate-spin-very-slow {
+    animation: orbit-slow 90s linear infinite;
+  }
+}

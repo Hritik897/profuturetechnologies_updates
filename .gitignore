@@ -1,6 +1,11 @@
 # Dependency directories
 node_modules/
 jspm_packages/
+.next/
+.next-verify/
+out/
+next-env.d.ts
+tsconfig.tsbuildinfo
 
 # Local environment variables and secrets (CRITICAL)
 .env
